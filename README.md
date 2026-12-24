@@ -1,174 +1,54 @@
-# PraxyOS
+# PraxyOS 🖥️
 
-<p align="center">
-  <b>A hobby operating system built from scratch using C# and Cosmos.</b>
-  <br>
-  Exploring operating system concepts, low-level development, storage management, and system interaction.
-</p>
-
----
-
-## About
-
-PraxyOS is an experimental operating system developed as a personal learning project using C# and the Cosmos operating system development framework.
-
-The goal of this project is to understand how operating systems work internally while gradually building a functional command-line environment with features such as command execution, system information, uptime tracking, and filesystem operations.
-
-This project is continuously evolving, with new functionality being added as development progresses.
-
-## Current Version
-
-**v11.45**
+A command-line hobby operating system written in C# on the [Cosmos](https://github.com/CosmosOS/Cosmos) framework. It's a student passion project to learn how an OS talks to disks, networks and users.
 
 ## Features
 
-### Command-Line Interface
-- Custom command-line shell.
-- Interactive command input.
-- Command history tracking.
-- Case-insensitive command recognition.
-- Custom terminal prompt: `:)->-<(:`
+- FAT32 file system with directory creation
+- DHCP networking
+- Web search and a webpage text reader with paging
+- AI assistant powered by the Google Gemini API
+- Games: number guessing, rock paper scissors, coin toss, quiz and two-player Tic-Tac-Toe
 
-### System Commands
+## Commands
 
-| Command | Description |
+| Command | What it does |
 |---|---|
-| `help` | Displays available commands. |
-| `About` | Displays information about PraxyOS. |
-| `Contact` | Displays developer contact information. |
-| `Clear` | Clears the terminal screen. |
-| `Version` | Displays the current OS version. |
-| `Exit` | Shuts down the operating system. |
-| `echo <text>` | Prints the supplied text. |
-| `date` | Displays the current date and time. |
-| `Calc <a> <b>` | Performs basic arithmetic operations. |
-| `Sysinfo` | Displays system information. |
-| `History` | Displays previously entered commands. |
-| `UpTime` | Displays the system uptime. |
-| `mkdir <name>` | Creates a directory on the mounted filesystem. |
+| `help` | Lists the commands |
+| `About`, `Version`, `Sysinfo` | Information about the OS |
+| `Clear`, `Exit` | Clear the screen, shut down |
+| `date`, `UpTime` | Current date and time, time since boot |
+| `echo <text>` | Prints your text |
+| `calc <a> <b>` | Then press `+ - * /` (whole numbers) |
+| `History`, `ClearHistory` | Show or clear command history |
+| `mkdir <name>` | Creates a folder |
+| `connectN` | Connects to the network |
+| `searchWeb <query>` | Searches the web |
+| `readURL <url>` | Shows a webpage as text |
+| `ai <question>` | Asks the AI |
+| `NumberGuessingGame`, `playRockPaperScissors`, `coinToss`, `quiz`, `tic-tac-toe` | Games |
 
-### System Information
-PraxyOS includes a custom system information screen displaying:
-- Operating system name and version.
-- Current operating status.
-- Programming language.
-- Development framework.
-- Architecture information.
+## Running it
 
-### Storage and Filesystem
-- Virtual disk detection.
-- GPT partition table initialization for a new blank disk.
-- Partition creation.
-- FAT32 filesystem formatting.
-- Filesystem mounting at `/mnt`.
-- Directory creation through the shell.
-- Persistent virtual disk storage.
+You need the .NET SDK, the Cosmos tools and QEMU.
 
-## Tech Stack
+1. Clone the repo:
+   ```
+   git clone https://github.com/prabuddha34/Praxy-OS.git
+   cd Praxy-OS
+   ```
+2. For the AI, create a key at [Google AI Studio](https://aistudio.google.com/apikey) and put it in `AI.cs` in place of `PUT_YOUR_KEY_HERE`. **Never commit your key.**
+3. Build and run:
+   ```
+   cosmos build
+   cosmos run
+   ```
+4. Inside PraxyOS, type `connectN` before using the web or AI commands.
 
-| Component | Technology |
-|---|---|
-| Programming Language | C# |
-| OS Development Framework | Cosmos |
-| Architecture Target | x86-64 |
-| Filesystem | FAT32 |
-| Partitioning | GPT |
-| Virtualization | QEMU |
-| Development Environment | Visual Studio / Cosmos SDK |
+> Run PraxyOS in a virtual machine. On a blank disk it creates a partition and formats it.
 
-## Project Structure
+## Roadmap
 
-```text
-PraxyOS/
-│
-├── Kernel.cs
-├── Project1.csproj
-├── disk.img
-│
-└── output-x64/
-    └── Project1.iso
-```
-
-## Getting Started
-
-### Prerequisites
-
-- Windows
-- .NET SDK compatible with your Cosmos installation
-- Cosmos Gen3 SDK
-- QEMU
-- PowerShell
-
-### Build
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/PraxyOS.git
-```
-
-Navigate to the project directory:
-
-```powershell
-cd Project1
-```
-
-Build the operating system:
-
-```powershell
-cosmos build -a x64
-```
-
-### Create a Virtual Disk
-
-Create a 128 MB virtual disk:
-
-```powershell
-qemu-img create -f raw disk.img 128M
-```
-
-### Run
-
-Launch PraxyOS using QEMU:
-
-```powershell
-cosmos run --disk disk.img
-```
-
-**Note:** The first boot initializes the blank virtual disk, creates a partition, and formats it as FAT32. Subsequent boots reuse the existing filesystem.
-
-Only use a disposable virtual disk when testing automatic partitioning and formatting.
-
-## Development Goals
-
-PraxyOS is an ongoing project. Planned improvements include:
-
-- [ ] Improved command-line interface.
-- [ ] File creation and reading commands.
-- [ ] Directory listing (`ls`).
-- [ ] File deletion.
-- [ ] Better filesystem navigation.
-- [ ] More detailed system diagnostics.
-- [ ] Improved error handling.
-- [ ] Process and memory management experiments.
-- [ ] More advanced operating system functionality.
-
-## Philosophy
-
-PraxyOS is not intended to compete with production operating systems.
-
-It is a hands-on experiment in understanding how software interacts with hardware, how filesystems operate, and how an operating system can be built incrementally.
-
-Every feature is an opportunity to learn something new.
-
-## Developer
-
-**Prabuddha Pal**
-
-- GitHub: [@prabuddha34](https://github.com/prabuddha34)
-
----
-
-<p align="center">
-  <b>PraxyOS — Built with curiosity. Developed with passion.</b>
-</p>
+- `ls`, `cat` and file writing
+- Split the kernel into smaller files
+- More games
