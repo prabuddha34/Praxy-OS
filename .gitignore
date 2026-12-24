@@ -1,0 +1,8 @@
+bin/
+obj/
+output*/
+*.iso
+*.img
+*.qcow2
+.vs/
+build-log.txt
