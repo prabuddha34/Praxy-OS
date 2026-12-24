@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PraxyOS - a hobby operating system in C#</title>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light dark;--bg:#eef0fa;--ink:#161a3a;--accent:#3b35c4;--screen:#000;--text:#e8e8e8;--face:#ffd23f}
+  @media (prefers-color-scheme:dark){:root{--bg:#171a33;--ink:#e9eaff;--accent:#ffd23f}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px}
+  h1,h2,.screen{font-family:VT323,monospace;font-weight:400}
+  h1{font-size:clamp(64px,16vw,120px);line-height:.9;margin:0 0 16px}
+  h2{font-size:36px;margin:48px 0 8px}
+  .screen{background:var(--screen);color:var(--text);font-size:21px;line-height:1.35;padding:20px;margin:32px 0;overflow-x:auto;white-space:pre}
+  .screen b{color:var(--face);font-weight:400}
+  a{color:var(--accent)}
+  .button{display:inline-block;background:var(--accent);color:var(--bg);padding:12px 22px;margin-right:16px;font-weight:700;text-decoration:none}
+  a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  img{max-width:100%}
+  dt{font:24px VT323,monospace;margin-top:12px}
+  dd{margin:0}
+</style>
+</head>
+<body>
+<main>
+  <h1>PraxyOS</h1>
+  <p>A small command-line operating system written in C# on the Cosmos framework, built by a student to learn how computers work underneath.</p>
+  <p>
+    <a class="button" href="https://github.com/prabuddha34/Praxy-OS/releases/latest">Download the ISO</a>
+    <a href="https://github.com/prabuddha34/Praxy-OS">View the code</a>
+  </p>
+
+  <div class="screen" aria-label="Example PraxyOS session">Booting OS...
+<b>:)-&gt;-&lt;(:</b> connectN
+Dhcp is sucessfully connected to the network!
+IP Address: 10.0.2.15
+<b>:)-&gt;-&lt;(:</b> tic-tac-toe
+Welcome to Tic-Tac-Toe!</div>
+
+  <img src="screenshot.png" alt="PraxyOS running in QEMU" onerror="this.remove()">
+
+  <h2>What it can do</h2>
+  <dl>
+    <dt>connectN, searchWeb, readURL</dt><dd>Get online, search the web and read pages as text.</dd>
+    <dt>ai</dt><dd>Ask an AI a question. This needs your own API key, so build from source to use it.</dd>
+    <dt>mkdir</dt><dd>Make folders on a FAT32 disk.</dd>
+    <dt>calc, date, UpTime, Sysinfo</dt><dd>Everyday tools.</dd>
+    <dt>tic-tac-toe, quiz, coinToss and more</dt><dd>Games for when the code won’t build.</dd>
+  </dl>
+
+  <h2>Try it</h2>
+  <p>Download the ISO, boot it in QEMU and type <code>help</code>. Use a virtual machine, not your real computer.</p>
+</main>
+</body>
+</html>
