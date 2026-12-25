@@ -633,6 +633,9 @@ namespace Project1
                 Console.WriteLine("coinToss->starts the coin toss game!");
                 Console.WriteLine("quiz->starts the quiz game!");
                 Console.WriteLine("tic-tac-toe->starts the tic-tac-toe game!");
+                Console.WriteLine("gui->starts the graphical user interface!");
+                Console.WriteLine("catchBox->starts the catch a box game!");
+                Console.WriteLine("RPS->starts the rock paper scissors game but it is in GUI!");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -891,6 +894,15 @@ namespace Project1
             {
                 playTicTacToe();
             }
+            else if(input.Equals("catchBox", StringComparison.OrdinalIgnoreCase))
+            {
+                CatchBox.Show();
+            }
+            else if(input.Equals("RPS", StringComparison.OrdinalIgnoreCase))
+            {
+                RPS.Show();
+            }
+           
 
             else
             {
