@@ -636,6 +636,8 @@ namespace Project1
                 Console.WriteLine("gui->starts the graphical user interface!");
                 Console.WriteLine("catchBox->starts the catch a box game!");
                 Console.WriteLine("RPS->starts the rock paper scissors game but it is in GUI!");
+                Console.WriteLine("treasure->starts the treasure hunt game!");
+                Console.WriteLine("diceGUI->starts the dice roll game in GUI");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -902,7 +904,14 @@ namespace Project1
             {
                 RPS.Show();
             }
-           
+            else if(input.Equals("treasure", StringComparison.OrdinalIgnoreCase))
+            {
+                Treasure.Show();
+            }
+            else if(input.Equals("diceGUI", StringComparison.OrdinalIgnoreCase))
+            {
+                DiceRoll.Show();
+            }
 
             else
             {

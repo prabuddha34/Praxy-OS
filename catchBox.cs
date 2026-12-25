@@ -17,7 +17,7 @@ namespace Project1
             int score = 0;
             Random random = new Random();
 
-            //initial box position!
+            //initial box position!s
             int boxX = 200, boxY = 150;
             while (score < 10)
             {
@@ -29,7 +29,7 @@ namespace Project1
                     boxX = random.Next(0, 500);
                     boxY = random.Next(60, 400);
                 } 
-                canvas.Clear(Color.Black);
+                canvas.Clear(Color.Pink);
                 canvas.DrawString("Score: " + score + " / 10", font, Color.White, 10, 10);
                 canvas.DrawFilledRectangle(Color.Red, boxX, boxY, 50, 50);
                 canvas.DrawFilledCircle(Color.White, x, y, 6);
@@ -38,7 +38,7 @@ namespace Project1
 
 
             }
-
+            
         }
         }
     }

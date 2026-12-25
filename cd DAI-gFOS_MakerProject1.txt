@@ -1,0 +1,6 @@
+cd D:\AI-gF\OS_Maker\Project1
+git add .
+git restore --staged AI.cs
+git commit -m "Adding more GUI games and getting the canvas color fixed :)"
+git pull --rebase --autostash origin main
+git push origin HEAD:main

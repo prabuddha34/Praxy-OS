@@ -16,7 +16,7 @@ namespace Project1
 
             while (true)
             {
-                 canvas.Clear(Color.Yellow);
+                 canvas.Clear(Color.Red);
                   canvas.DrawString("1 Rock  2 Paper  3 Scissors  0 Exit", font, Color.White, 20, 20);
                 canvas.DrawString(result, font, Color.Yellow, 20, 80);
                    canvas.Display();
