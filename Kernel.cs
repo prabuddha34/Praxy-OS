@@ -640,6 +640,7 @@ namespace Project1
                 Console.WriteLine("diceGUI->starts the dice roll game in GUI");
                 Console.WriteLine("snake->play the iconic snake game in my OS");
                 Console.WriteLine("Notepad->Adding a notepad over here");
+                Console.WriteLine("Prax->to start the Prax Programming Language and do something with it !");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -921,6 +922,10 @@ namespace Project1
             else if(input.Equals("Notepad", StringComparison.OrdinalIgnoreCase))
             {
                 Notepad.Show();
+            }
+            else if (input.Equals("Prax", StringComparison.OrdinalIgnoreCase))
+            {
+                Prax.Start();
             }
 
             else
