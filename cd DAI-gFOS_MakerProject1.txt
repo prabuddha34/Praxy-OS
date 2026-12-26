@@ -1,6 +1,6 @@
 cd D:\AI-gF\OS_Maker\Project1
 git add .
 git restore --staged AI.cs
-git commit -m "So trying my hard to make this OS support my lang so I  am going right now good night! :("
+git commit -m "Adding the programming feature in this OS but only the print function is working :( damn it "
 git pull --rebase --autostash origin main
 git push origin HEAD:main
