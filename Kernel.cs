@@ -925,9 +925,12 @@ namespace Project1
             }
             else if (input.Equals("Prax", StringComparison.OrdinalIgnoreCase))
             {
-                Prax.Start();
+                Cool.Start();
             }
-
+            else if (input.Equals("GUI", StringComparison.OrdinalIgnoreCase))
+            {
+                Gui.Show();
+            }
             else
             {
                 Console.WriteLine("Unknown Command!");

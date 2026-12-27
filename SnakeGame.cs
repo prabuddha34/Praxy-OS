@@ -1,4 +1,4 @@
-﻿/*ing Cosmos.Kernel.System.Graphics;
+﻿using Cosmos.Kernel.System.Graphics;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -7,13 +7,12 @@ namespace Project1
 {
    public  static class SnakeGame
     {
-        public static void Run()
+        public static void Show()
         {
-            Canvas screen = new SVGAIICanvas(
-    new Mode(640, 480, ColorDepth.ColorDepth32));
+            Console.WriteLine("Not working sorry!");
         }
     }
 
-}*/
+}
 
 //No working on this ! as i am facing errors!
