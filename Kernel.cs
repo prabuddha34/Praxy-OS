@@ -641,6 +641,9 @@ namespace Project1
                 Console.WriteLine("snake->play the iconic snake game in my OS");
                 Console.WriteLine("Notepad->Adding a notepad over here");
                 Console.WriteLine("Prax->to start the Prax Programming Language and do something with it !");
+                Console.WriteLine("PraxPet->a pet that lives and you have to take care of it !");
+                Console.WriteLine("life->the game of life simulation!");
+                Console.WriteLine("matrix->escape the matrix :) for that run this command!");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -931,10 +934,34 @@ namespace Project1
             {
                 Gui.Show();
             }
+           /* else if (input.Equals("PraxPet",StringComparison.OrdinalIgnoreCase))
+            {
+                PraxyPet.StartPet(TerminalWriteLine, ReadTerminalInput, fileSystemReady);
+            }*/
+            else if (input.Equals("life", StringComparison.OrdinalIgnoreCase))
+            {
+                PraxyArt.Life();
+            }
+
+            else if (input.Equals("matrix", StringComparison.OrdinalIgnoreCase))
+            {
+                PraxyArt.Matrix();
+            }
+
             else
             {
                 Console.WriteLine("Unknown Command!");
             }
+        }
+
+        private void TerminalWriteLine(string obj)
+        {
+            throw new NotImplementedException();
+        }
+
+        private string ReadTerminalInput(string arg)
+        {
+            throw new NotImplementedException();
         }
     }
 }
