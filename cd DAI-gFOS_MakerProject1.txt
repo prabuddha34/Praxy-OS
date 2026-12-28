@@ -1,6 +1,6 @@
 cd D:\AI-gF\OS_Maker\Project1
 git add .
 git restore --staged AI.cs
-git commit -m "Adding the programming feature in this OS and it can do the storing and printing and also added a digital clock for coolness and a menu to navigate so it is V2.0 right now "
+git commit -m "Adding the life game heard it and took help and same for the matrix! "
 git pull --rebase --autostash origin main
 git push origin HEAD:main
