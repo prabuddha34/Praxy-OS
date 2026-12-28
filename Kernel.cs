@@ -644,6 +644,7 @@ namespace Project1
                 Console.WriteLine("PraxPet->a pet that lives and you have to take care of it !");
                 Console.WriteLine("life->the game of life simulation!");
                 Console.WriteLine("matrix->escape the matrix :) for that run this command!");
+                Console.WriteLine("audio->to add the audio feature in it ! :)");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -946,6 +947,10 @@ namespace Project1
             else if (input.Equals("matrix", StringComparison.OrdinalIgnoreCase))
             {
                 PraxyArt.Matrix();
+            }
+            else if (input.Equals("audio", StringComparison.OrdinalIgnoreCase))
+            {
+                AudioCommands.AudioCommand(input);
             }
 
             else
