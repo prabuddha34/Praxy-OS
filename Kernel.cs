@@ -645,6 +645,8 @@ namespace Project1
                 Console.WriteLine("life->the game of life simulation!");
                 Console.WriteLine("matrix->escape the matrix :) for that run this command!");
                 Console.WriteLine("audio->to add the audio feature in it ! :)");
+                Console.WriteLine("piano->to play the piano :)");
+                Console.WriteLine("Doom->to play the iconic game DOOM !");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -950,7 +952,15 @@ namespace Project1
             }
             else if (input.Equals("audio", StringComparison.OrdinalIgnoreCase))
             {
-                AudioCommands.AudioCommand(input);
+                AudioCommands.AudioCommand(input); //lets see it first
+            }
+            else if (input.Equals("piano", StringComparison.OrdinalIgnoreCase))
+            {
+                Piano.Show();
+            }
+            else if (input.Equals("doom",StringComparison.OrdinalIgnoreCase))
+            {
+                Doom.Show();
             }
 
             else
