@@ -647,6 +647,7 @@ namespace Project1
                 Console.WriteLine("audio->to add the audio feature in it ! :)");
                 Console.WriteLine("piano->to play the piano :)");
                 Console.WriteLine("Doom->to play the iconic game DOOM !");
+                Console.WriteLine("seeStatusOFMouse->so it is right now a driver class i am learning and trying to do it on laptop :)");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -961,6 +962,13 @@ namespace Project1
             else if (input.Equals("doom",StringComparison.OrdinalIgnoreCase))
             {
                 Doom.Show();
+            }
+            else if (input.Equals("seeStatusOFMouse",StringComparison.OrdinalIgnoreCase))
+            {
+                //HERE the code calls!
+                Driver.show();
+
+
             }
 
             else

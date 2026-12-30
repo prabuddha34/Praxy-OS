@@ -1,4 +1,4 @@
-<Project Sdk="Cosmos.Sdk/3.0.105">
+<Project Sdk="Cosmos.Sdk/3.0.109">
   <PropertyGroup>
 	  <CosmosEnableAudio>true</CosmosEnableAudio>
     <OutputType>Exe</OutputType>
@@ -7,11 +7,12 @@
     <CosmosEnableGraphics>true</CosmosEnableGraphics>
     <CosmosEnableKeyboard>true</CosmosEnableKeyboard>
     <StackTraceSupport>false</StackTraceSupport>
+	  <NoWarn>$(NoWarn);COSMOS0003</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Cosmos.Kernel" Version="3.0.105" />
-    <PackageReference Include="Cosmos.Kernel.System" Version="3.0.105" />
+    <PackageReference Include="Cosmos.Kernel" Version="3.0.109" />
+    <PackageReference Include="Cosmos.Kernel.System" Version="3.0.109" />
     <PackageReference Include="Cosmos.Network.Http" Version="3.0.0" />
   </ItemGroup>
 
