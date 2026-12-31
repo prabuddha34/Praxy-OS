@@ -2,6 +2,6 @@ cd /d D:\AI-gF\OS_Maker\Project1
 git add .
 git restore --staged AI.cs
 git status
-git commit -m "Adding the mouse that it can check connected or not i really want to do this shit for the actual mouse not the virtual one :('"
+git commit -m "Trying to add the weather api here :( help"
 git pull --rebase --autostash origin main
 git push origin HEAD:main
