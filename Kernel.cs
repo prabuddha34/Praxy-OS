@@ -648,6 +648,7 @@ namespace Project1
                 Console.WriteLine("piano->to play the piano :)");
                 Console.WriteLine("Doom->to play the iconic game DOOM !");
                 Console.WriteLine("seeStatusOFMouse->so it is right now a driver class i am learning and trying to do it on laptop :)");
+                Console.WriteLine("weather->to access the weather shit :)");
             }
             else if (input.Equals("About", StringComparison.OrdinalIgnoreCase))
             {
@@ -970,7 +971,10 @@ namespace Project1
 
 
             }
-
+            else if (input.Equals("weather",StringComparison.OrdinalIgnoreCase))
+            {
+                weather.Show();
+            }
             else
             {
                 Console.WriteLine("Unknown Command!");
